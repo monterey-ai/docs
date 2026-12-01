@@ -303,6 +303,26 @@
     {
       "source": "/security/sso",
       "destination": "/sso/okta-oidc"
+    },
+    {
+      "source": "/ask-monty",
+      "destination": "/monty/overview"
+    },
+    {
+      "source": "/csv-upload",
+      "destination": "/feedback-csv-upload"
+    },
+    {
+      "source": "/linear",
+      "destination": "/integrations/linear"
+    },
+    {
+      "source": "/jira",
+      "destination": "/integrations/jira"
+    },
+    {
+      "source": "/asana",
+      "destination": "/integrations/asana"
     }
   ]
 }
